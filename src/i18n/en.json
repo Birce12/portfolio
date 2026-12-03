@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "homeTitle": "Birce Dervishaliaj | Full-Stack Developer",
+    "homeDescription": "Full-Stack Developer in Tirana working with React, Node.js and PostgreSQL.",
+    "notFoundTitle": "Page not found | Birce Dervishaliaj"
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "main": "Main",
+    "about": "About",
+    "skills": "Skills",
+    "experience": "Experience",
+    "projects": "Projects",
+    "education": "Education",
+    "contact": "Contact",
+    "language": "Language",
+    "darkMode": "Dark mode",
+    "menu": "Menu",
+    "lightMode": "Light mode"
+  },
+  "hero": {
+    "viewProjects": "View projects",
+    "contact": "Contact",
+    "download": "Download",
+    "photoAlt": "Portrait of Birce Dervishaliaj"
+  },
+  "sections": {
+    "about": "About",
+    "skills": "Key skills",
+    "experience": "Experience",
+    "projects": "Featured projects",
+    "education": "Education & Certification",
+    "documents": "Downloads",
+    "contact": "Contact"
+  },
+  "projects": {
+    "filter": "Filter by technology",
+    "all": "All",
+    "back": "Back to projects",
+    "problem": "Problem",
+    "role": "My role",
+    "built": "What I built",
+    "stack": "Tech stack",
+    "screenshots": "Screenshots",
+    "links": "Links",
+    "live": "Live site",
+    "repo": "Repository",
+    "private": "Not public",
+    "results": "Key results",
+    "details": "Project details",
+    "visit": "Live project: {{site}}"
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Message",
+    "send": "Send message",
+    "sending": "Sending…",
+    "sent": "Thank you. Your message was sent.",
+    "error": "The message could not be sent. Please email me directly.",
+    "mailtoNote": "Sending opens your email app.",
+    "subject": "Portfolio message from {{name}}"
+  },
+  "contact": {
+    "headline": "Let's build something together."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page does not exist.",
+    "home": "Go to the home page"
+  },
+  "about": {
+    "interests": "Professional interests"
+  }
+}

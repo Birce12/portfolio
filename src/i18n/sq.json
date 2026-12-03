@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "homeTitle": "Birce Dervishaliaj | Zhvillues Full-Stack",
+    "homeDescription": "Zhvillues Full-Stack në Tiranë me React, Node.js dhe PostgreSQL.",
+    "notFoundTitle": "Faqja nuk u gjet | Birce Dervishaliaj"
+  },
+  "nav": {
+    "skip": "Kalo te përmbajtja",
+    "main": "Kryesore",
+    "about": "Rreth meje",
+    "skills": "Aftësitë",
+    "experience": "Përvoja",
+    "projects": "Projektet",
+    "education": "Arsimi",
+    "contact": "Kontakt",
+    "language": "Gjuha",
+    "darkMode": "Pamja e errët",
+    "menu": "Menuja",
+    "lightMode": "Pamja e çelët"
+  },
+  "hero": {
+    "viewProjects": "Shiko projektet",
+    "contact": "Kontakt",
+    "download": "Shkarko",
+    "photoAlt": "Portret i Birce Dervishaliaj"
+  },
+  "sections": {
+    "about": "Rreth meje",
+    "skills": "Aftësitë kryesore",
+    "experience": "Përvoja",
+    "projects": "Projekte të zgjedhura",
+    "education": "Arsimi dhe Certifikimet",
+    "documents": "Shkarkime",
+    "contact": "Kontakt"
+  },
+  "projects": {
+    "filter": "Filtro sipas teknologjisë",
+    "all": "Të gjitha",
+    "back": "Kthehu te projektet",
+    "problem": "Problemi",
+    "role": "Roli im",
+    "built": "Çfarë ndërtova",
+    "stack": "Teknologjitë",
+    "screenshots": "Pamje nga ekrani",
+    "links": "Lidhje",
+    "live": "Faqja live",
+    "repo": "Depoja e kodit",
+    "private": "Jo publike",
+    "results": "Rezultatet kryesore",
+    "details": "Detajet e projektit",
+    "visit": "Projekti live: {{site}}"
+  },
+  "form": {
+    "name": "Emri",
+    "email": "Email",
+    "message": "Mesazhi",
+    "send": "Dërgo mesazhin",
+    "sending": "Po dërgohet…",
+    "sent": "Faleminderit. Mesazhi u dërgua.",
+    "error": "Mesazhi nuk u dërgua. Ju lutem më shkruani me email.",
+    "mailtoNote": "Dërgimi hap aplikacionin tuaj të email-it.",
+    "subject": "Mesazh nga portofoli, nga {{name}}"
+  },
+  "contact": {
+    "headline": "Le të ndërtojmë diçka së bashku."
+  },
+  "notFound": {
+    "title": "Faqja nuk u gjet",
+    "text": "Kjo faqe nuk ekziston.",
+    "home": "Shko te faqja kryesore"
+  },
+  "about": {
+    "interests": "Interesat profesionale"
+  }
+}

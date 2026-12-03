@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+.env.local
+# originals; the published copies live in public/files/
+/*.pdf
