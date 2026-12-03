@@ -4,7 +4,7 @@ export const profile = {
   name: 'Birce Dervishaliaj',
   email: 'dervishaliajbirce@gmail.com',
   phone: '+355 69 664 4862',
-  linkedin: 'https://www.linkedin.com/in/bircedevishaliaj/',
+  linkedin: 'https://www.linkedin.com/in/bircedervishaliaj/',
   github: 'https://github.com/Birce12',
   location: { en: 'Tirana, Albania', sq: 'Tiranë, Shqipëri' },
   role: { en: 'Full-Stack Developer', sq: 'Zhvillues Full-Stack' },

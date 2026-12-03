@@ -74,16 +74,3 @@ Set `SITE_URL` if you use a custom domain.
 GitHub Actions. `.github/workflows/deploy.yml` fills in `SITE_URL` and `BASE_PATH`. Add
 `VITE_FORMSPREE_ENDPOINT` as a repository variable if you use Formspree. If the first run happened
 before Pages was enabled, run the workflow again.
-
-## Remaining TODOs
-
-- [ ] Rent a Stroller: the problem it solves, key results, repository link if public
-- [ ] Property Management Platform: the problem it solves, key results
-- [ ] This portfolio: the problem, your role, repository and live links
-- [ ] More projects, if any
-- [ ] `VITE_FORMSPREE_ENDPOINT` (optional)
-- [ ] `SITE_URL` (not needed for GitHub Pages or a default Vercel address)
-- [ ] Check the LinkedIn address: it reads `bircedevishaliaj`, without the "r" in "dervishaliaj"
-- [ ] Check the Albanian text
-- [ ] Move `public/files/BirceProfilePicture.png` (2 MB, unused by the site) elsewhere if you do not
-      want it published
